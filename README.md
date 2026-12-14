@@ -22,6 +22,8 @@ This chapter builds on the foundations of AI strategy, technology, data, people,
 | [C1, Part 4: Designing Agent-Enabled Operating Capabilities](articles/04_agent_operating_contract.md)                                    | [Agent Operating Contract](templates/04_agent_operating_contract_template.md)                        |
 | [C1, Part 5: Three Industries, One Agentic Architecture Challenge](articles/05_three_industry_case_studies.md)                                    | [Cross-Industry Capability and Autonomy Matrix](templates/05_cross_industry_capability_autonomy_matrix.md)        |
 | [C1, Part 6: From Business Problem to First Agentic Capability](articles/06_first_agentic_capability_blueprint.md)                                    | [First Agentic Capability Blueprint](templates/06_first_agentic_capability_blueprint.md)        |
+| [C1, Part 7: From a Working Agent to a Production Capability](articles/07_from_agent_to_production.md)                                    | [Agentic Production Readiness Review](templates/07_production_readiness_checklist.md)        |
+
 
 New entries will be added to this table as their articles and companion templates are published.
 
